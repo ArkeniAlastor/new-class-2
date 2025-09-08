@@ -42,7 +42,7 @@ public:   // интерфейс объекта
     {
         return x;
     }
-    void SetxY(int y)
+    void SetxY(int a)
     {
         if (a <= 0)
         {
